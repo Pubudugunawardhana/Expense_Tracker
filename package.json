@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "version": "2.0.0",
+  "license": "MIT",
   "description": "Spendly – a modern, AI-assisted personal finance tracker (React + TypeScript + Express + MongoDB).",
   "workspaces": [
     "packages/*",
