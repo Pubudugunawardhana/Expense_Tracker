@@ -16,7 +16,7 @@ Track income and expenses in any currency, scan receipts, set budgets and get in
 ![Express](https://img.shields.io/badge/Express_5-000?logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_AI-D97757?logo=anthropic&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![License: All rights reserved](https://img.shields.io/badge/License-All_rights_reserved-red.svg)
 
 </div>
 
@@ -132,7 +132,7 @@ Found a vulnerability? Please report it privately — see [SECURITY.md](SECURITY
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE).
+All rights reserved. This code may not be copied, modified or distributed without written permission. See [LICENSE](LICENSE).
 
 ---
 
